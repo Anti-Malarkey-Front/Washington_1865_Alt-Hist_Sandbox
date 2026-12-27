@@ -2,7 +2,7 @@ title: Constitutional Reform
 new-page: true
 is-card: true
 view-if: rep_majority = 1 and limit = 1
-tags: cotus_affairs
+tags: cotus_affairs, congressional_actions 
 on-arrival: month_actions += 1; constitutional_reform_timer += 12;
 card-image: img/portraits/Thaddeus_Stevens.jpg
 go-to: reforms_menu
