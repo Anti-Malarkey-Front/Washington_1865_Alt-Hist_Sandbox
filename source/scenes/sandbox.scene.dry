@@ -651,7 +651,7 @@ Lowered KKK militancy.
 
 @bankkk
 go-to: editparamilitary
-view-if: sh_banned == 0
+view-if: Q.kkk_banned == 0
 on-arrival: {!
 Q.kkk_banned = 1;
 !}
@@ -660,7 +660,7 @@ Banned the KKK.
 
 @unbankkk
 go-to: editparamilitary
-view-if: sh_banned != 0
+view-if: Q.kkk_banned != 0
 on-arrival: {!
 Q.kkk_banned = 0;
 !}
