@@ -1,15 +1,15 @@
-title: Party Affairs
+title: Executive Actions
 is-pinned-card: true
 tags: advisor
-card-image: img/Konigsberger_Allgemeine_Zeitung.png
+card-image: img
 on-arrival: last_party_action = 1
 new-page: true 
 
-= Party Affairs
+= Executive Actions
 
 Rather than relying on random cards, we can instead choose directly which actions we want to take.
 
-- #party_affairs
+- #executive_actions
 - @back: Return to main
 
 @back
