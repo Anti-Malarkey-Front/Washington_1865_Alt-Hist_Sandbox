@@ -2,7 +2,7 @@ title: Party Affairs
 is-card: true
 is-pinned-card: true
 tags: advisor
-card-image: img/Konigsberger_Allgemeine_Zeitung.png
+card-image: img/Party.png
 on-arrival: last_party_action = 1
 new-page: true 
 
