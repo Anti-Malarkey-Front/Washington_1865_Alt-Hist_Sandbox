@@ -1,15 +1,15 @@
-title: Party Affairs
+title: Congressional Actions
 is-pinned-card: true
 tags: advisor
 card-image: img/Konigsberger_Allgemeine_Zeitung.png
 on-arrival: last_party_action = 1
 new-page: true 
 
-= Party Affairs
+= Congressional Actions 
 
 Rather than relying on random cards, we can instead choose directly which actions we want to take.
 
-- #party_affairs
+- #congressional_actions
 - @back: Return to main
 
 @back
